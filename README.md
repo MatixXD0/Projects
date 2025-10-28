@@ -86,13 +86,36 @@ Includes:
 > Useful for educational purposes and algorithm performance visualization.
 
 ---
+### 6. [🌐 LDI – Company Website Development](https://www.ldi.info.pl/)
+> **WordPress · Frontend Customization · SEO Optimization**
+
+A professional website built for **LDI company**, focused on showcasing their services and contact information.  
+My responsibilities included:
+- Setting up and customizing the **WordPress** environment  
+- Implementing responsive **frontend layout** and branding elements  
+- Optimizing content for **SEO** and performance  
+
+> A complete, production-ready website delivering a clean and informative user experience.
+
+---
+### 7. [💻 Informatyka KUL – Collaborative Website Project](http://test.informatykakul.pl/) *(in progress)*
+> **WordPress · Team Collaboration · Web Design**
+
+Ongoing collaboration on the development of a new website for the **Computer Science Department at KUL**.  
+My role includes:
+- Assisting in **frontend structure and layout design**  
+- Coordinating with other developers on **content organization**  
+- Implementing custom **WordPress components** and plugins  
+
+> The site is currently under construction, aiming to modernize the department’s online presence.
+---
 
 ## 🧑‍💻 About Me
 
 - 🎓 Computer Science student at **John Paul II Catholic University of Lublin (KUL)**
 - 💼 President of the **KUL Computer Science Student Research Group**
 - 📚 I love learning new technologies and constantly improving my skills
-- 📱 Focus on **Android** (Compose, Firebase, Maps) and **Java** (Spring) development.
+- 📱 Focus on **Android** (Compose, Firebase, Maps), **Java** (Spring), and **Web development** (WordPress, frontend).
 - 🌍 Based in Poland
 
 ---
